@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<intercambio_fime>
+    <universidad id="1">
+        <nombre>Universidad Nacional Autónoma de México (UNAM)</nombre>
+        <tipo>Nacional</tipo>
+        <ubicacion>Ciudad de México, México</ubicacion>
+        <programa>Movilidad Académica Nacional - Facultad de Ingeniería (Ingeniería en Computación)</programa>
+        <requisitos>Promedio mínimo de 85, tener al menos el 50% de créditos aprobados en ITS y carta de exposición de motivos.</requisitos>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Z3v0TXGkqen2gSmxlndRMWwlxyO9Zx6KodGGw8ntyg&amp;s=10</imagen>
+        <enlace>https://www.unaminternacional.unam.mx/</enlace>
+    </universidad>
+
+    <universidad id="2">
+        <nombre>Universidad Politécnica de Madrid (UPM)</nombre>
+        <tipo>Internacional</tipo>
+        <ubicacion>Madrid, España</ubicacion>
+        <programa>Intercambio Internacional - Escuela Técnica Superior de Ingenieros Informáticos</programa>
+        <requisitos>Promedio mínimo de 85, pasaporte vigente, 60% de créditos aprobados y comprobante de solvencia económica.</requisitos>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVn3Q4tgM4J1YYD0y1CBMvdOcQbZgjPNG2jDaM0EokCwbLB8zjuciInZQ&amp;s=10</imagen>
+        <enlace>https://www.upm.es/Internacional</enlace>
+    </universidad>
+</intercambio_fime>
